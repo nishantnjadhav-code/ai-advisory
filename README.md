@@ -118,3 +118,8 @@ Marathi
 | 28 | Chilli             | Fruiting            | `pest_monitoring`     | What should I monitor for pests?       |    95 |
 | 29 | Chickpea           | Flowering           | `pest_monitoring`     | What should I monitor for pests?       |    90 |
 | 30 | **Any crop** (`*`) | **Any stage** (`*`) | `general_care`        | Give me general crop-care advice.      |    40 |
+
+
+git add .
+git commit -m "Update AgriSense advisory system"
+git push
