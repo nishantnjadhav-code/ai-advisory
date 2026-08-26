@@ -5,7 +5,6 @@ import CropSelector from "./components/CropSelector";
 import StageSelector from "./components/StageSelector";
 import RegionSelector from "./components/RegionSelector";
 import QuestionSelector from "./components/QuestionSelector";
-import ImageUpload from "./components/ImageUpload";
 import LanguageSelector from "./components/LanguageSelector";
 import AdviceCard from "./components/AdviceCard";
 import HistoryPanel from "./components/HistoryPanel";
@@ -28,7 +27,6 @@ function App() {
   // APPLICATION STATE
   // =====================================================
 
-  const [image, setImage] = useState(null);
   const [advice, setAdvice] = useState(null);
   const [loading, setLoading] = useState(false);
 
@@ -152,7 +150,6 @@ function App() {
     setQuestion("");
     setLanguage("en");
 
-    setImage(null);
     setAdvice(null);
 
     console.log("🌱 Advisory form reset.");
@@ -171,7 +168,6 @@ function App() {
 
       <Header />
 
-
       <main className="main-container">
 
         {/* =================================================
@@ -186,12 +182,10 @@ function App() {
               🌱 SMART FARMING
             </span>
 
-
             <h1>
               AI-Powered
               <span> Agricultural Advisory</span>
             </h1>
-
 
             <p>
               Get simple, practical crop advice based on
@@ -202,7 +196,6 @@ function App() {
           </div>
 
         </section>
-
 
         {/* =================================================
             ADVISORY SECTION
@@ -237,13 +230,11 @@ function App() {
 
               </div>
 
-
               <div className="step-indicator">
                 1
               </div>
 
             </div>
-
 
             {/* =================================================
                 FORM
@@ -261,7 +252,6 @@ function App() {
                 language={language}
               />
 
-
               {/* =================================================
                   CURRENT STAGE
               ================================================= */}
@@ -271,7 +261,6 @@ function App() {
                 onChange={setStage}
                 language={language}
               />
-
 
               {/* =================================================
                   REGION
@@ -285,7 +274,6 @@ function App() {
                 language={language}
               />
 
-
               {/* =================================================
                   QUESTION
               ================================================= */}
@@ -295,7 +283,6 @@ function App() {
                 onChange={setQuestion}
                 language={language}
               />
-
 
               {/* =================================================
                   LANGUAGE
@@ -307,17 +294,6 @@ function App() {
               />
 
             </div>
-
-
-            {/* =================================================
-                IMAGE UPLOAD
-            ================================================= */}
-
-            <ImageUpload
-              image={image}
-              onChange={setImage}
-            />
-
 
             {/* =================================================
                 ACTION BUTTONS
@@ -335,7 +311,6 @@ function App() {
               >
                 Reset
               </button>
-
 
               {/* GET ADVICE */}
 
@@ -356,7 +331,6 @@ function App() {
 
           </div>
 
-
           {/* =================================================
               ADVICE COLUMN
           ================================================= */}
@@ -367,7 +341,6 @@ function App() {
 
               <AdviceCard
                 advice={advice}
-                image={image}
               />
 
             ) : (
@@ -382,7 +355,6 @@ function App() {
                   🌾
                 </div>
 
-
                 {/* =================================================
                     EMPTY TITLE
                 ================================================= */}
@@ -390,7 +362,6 @@ function App() {
                 <h2>
                   Your Advisory Will Appear Here
                 </h2>
-
 
                 {/* =================================================
                     EMPTY DESCRIPTION
@@ -403,7 +374,6 @@ function App() {
                     Get Advice
                   </strong>.
                 </p>
-
 
                 {/* =================================================
                     FEATURES
@@ -436,7 +406,6 @@ function App() {
           </div>
 
         </section>
-
 
         {/* =================================================
             HISTORY

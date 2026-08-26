@@ -123,3 +123,43 @@ Marathi
 git add .
 git commit -m "Update AgriSense advisory system"
 git push
+
+Onion × Bulb Development × Fertilizer
+Wheat × Grain Development × Irrigation
+Cotton × Vegetative × Pest Monitoring
+Rice × Vegetative × Weed Control
+Soybean × Vegetative × Leaf Health
+Maize × Flowering × Irrigation Frequency
+Chickpea × Pod/Grain Formation × Irrigation
+Grape × Fruit Development × Fruit Quality
+Banana × Fruit Development × Irrigation
+Potato × Tuber Development × Soil Condition
+Chilli × Fruiting × Pest Prevention
+Mango × Fruit Set × Fruit Drop
+Turmeric × Tuber Development × Fertilizer
+Garlic × Bulb Development × Irrigation Frequency
+Cucumber × Fruiting × Fruit Quality
+Guava × Fruit Development × Fruiting Monitoring
+Papaya × Fruit Development × Fertilizer
+Groundnut × Pod/Grain Formation × Soil Condition
+Sugarcane × Vegetative × Irrigation Frequency
+Cauliflower × Vegetative × Pest Monitoring
+
+The Government of India's Soil Health Card system specifically uses soil nutrient status to recommend fertilizer dosage and soil amendments, and its soil assessment includes N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC and organic carbon.
+
+ICAR's current guidance is also emphasizing balanced fertilizer use, soil-test-based/site-specific nutrient management, organic inputs, biofertilizers and micronutrients, rather than indiscriminate chemical fertilizer use.
+
+
+
+| #  | Crop           | Stage                    | Question                                    |
+| -- | -------------- | ------------------------ | ------------------------------------------- |
+| 1  | 🍅 Tomato      | 🌼 Flowering             | **फुले का गळत आहेत?**                       |
+| 2  | 🧅 Onion       | 🧅 Bulb Development      | **पिकातील समस्यांची कोणती लक्षणे पाहावीत?** |
+| 3  | 🍎 Pomegranate | 🍎 Fruit Development     | **फळांची गुणवत्ता कशी टिकवावी?**            |
+| 4  | 🌾 Wheat       | 🌾 Grain Development     | **पीक योग्य प्रकारे वाढत आहे का?**          |
+| 5  | 🌿 Cotton      | 🌿 Vegetative Growth     | **पानांमध्ये काय पाहावे?**                  |
+| 6  | 🌾 Rice        | 🌿 Vegetative Growth     | **जोरदार पावसानंतर काय करावे?**             |
+| 7  | 🌽 Maize       | 🌼 Flowering             | **उष्ण हवामानात पिकाची काळजी कशी घ्यावी?**  |
+| 8  | 🌱 Soybean     | 🌾 Pod / Grain Formation | **हवामानानुसार कोणती काळजी घ्यावी?**        |
+| 9  | 🌶️ Chilli     | 🍅 Fruiting              | **फळे का गळत आहेत?**                        |
+| 10 | 🍇 Grape       | 🍎 Fruit Development     | **वाढणाऱ्या फळांची काळजी कशी घ्यावी?**      |
